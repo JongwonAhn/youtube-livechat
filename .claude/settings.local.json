@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Path \"C:\\\\DEV8_liveChat\\\\liveChat\" -Recurse -Depth 3)",
+      "Bash(Select-Object FullName)",
+      "Bash(find \"C:\\\\\\\\DEV8_liveChat\\\\\\\\liveChat\" -type f -name \"*.json\" -o -type f -name \"*.vue\" -o -type f -name \"*.ts\" -o -type f -name \"*.js\")",
+      "Bash(ls -la \"C:\\\\\\\\DEV8_liveChat\\\\\\\\liveChat\")",
+      "Bash(find \"C:\\\\\\\\DEV8_liveChat\\\\\\\\liveChat\\\\\\\\src\" -type f)",
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "Bash(Start-Sleep -Seconds 3)",
+      "Bash(Get-Content \"C:\\\\Users\\\\won\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\C--DEV8-liveChat-liveChat\\\\41e3ae21-078c-446f-af87-49e670e635f6\\\\tasks\\\\b23l4wjan.output\")",
+      "Bash(taskkill *)",
+      "PowerShell(Stop-Process *)",
+      "PowerShell(npm run *)",
+      "PowerShell(Get-ChildItem C:\\\\DEV8_liveChat\\\\liveChat\\\\release | Select-Object Name, @{N='Size\\(MB\\)';E={[math]::Round\\($_.Length/1MB,1\\)}})",
+      "PowerShell(Get-ChildItem C:\\\\DEV8_liveChat\\\\liveChat\\\\release -Recurse -Depth 1 | Select-Object Name, @{N='MB';E={[math]::Round\\($_.Length/1MB,1\\)}}, FullName)"
+    ]
+  }
+}
